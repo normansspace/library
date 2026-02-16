@@ -1,0 +1,12 @@
+body{
+}
+h2{
+    color: black;
+    background-color: antiquewhite;
+    padding: 30px;
+    font-size: 40px;
+    border-bottom: 2px solid black;
+    text-decoration: underline;
+    font-weight: bold;
+
+}
